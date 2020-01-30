@@ -10,7 +10,7 @@ The proposed system is an database application using MongoDB and Node.js. The mo
 
 **How to configure and run the project locally**: 
 
-1.Clone git repository locally-https://github.ccs.neu.edu/kushagramttl/DBMS-Project.git
+1.Clone git repository locally-https://github.com/Archanajith/Rent-a-Movie.git
 
 2.Import the project into IntelliJ.
 
